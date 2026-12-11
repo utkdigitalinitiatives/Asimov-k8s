@@ -7,7 +7,7 @@ resources:
   - cronjob.yaml
   # One file per Drupal site. Uncomment a site only after its infra repo has
   # applied the Key Vault passwords and the ESO grant (see the file header).
-  # - site-lib-main.yaml
+  - site-lib-main.yaml
   - site-mccarthy.yaml
 
 configMapGenerator:
