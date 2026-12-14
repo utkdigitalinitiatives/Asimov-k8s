@@ -4,8 +4,9 @@ metadata:
   name: apache-solr
   namespace: solr-system
 spec:
+  type: oci
   interval: 24h
-  url: https://solr.apache.org/charts
+  url: oci://ghcr.io/apache/solr-operator/helm
 ---
 apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
