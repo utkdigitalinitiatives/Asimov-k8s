@@ -76,7 +76,6 @@ spec:
 # which skips the cert check, because most of them send a cert for a different name. Not
 # plain HTTP: OIT plans to block port 80 at the campus firewall. All tested from an
 # in-cluster pod on Oct 29, 2026 (the OIT firewall lets the cluster reach port 443):
-#   - data.lib.utk.edu     200; cert is for dlstore.lib.utk.edu (bare metal)
 #   - raven.lib.utk.edu    200; cert is for alchemy.lib.utk.edu (VM)
 #   - kiwi.lib.utk.edu     200; cert matches
 #   - magpie.lib.utk.edu   200; cert is for didash.lib.utk.edu
@@ -109,7 +108,6 @@ spec:
   targets:
     staticConfig:
       static:
-        - https://data.lib.utk.edu
         - https://raven.lib.utk.edu
         - https://kiwi.lib.utk.edu
         - https://magpie.lib.utk.edu
